@@ -1,0 +1,262 @@
+{
+  "benchmark": {
+    "step_mean_us": 17.488931400000002,
+    "step_p99_us": 20.16741000000001,
+    "n_grid_steps": 129612
+  },
+  "experiment_1_rmse": {
+    "0s": {
+      "Naive iNAV": 0.05751145462117705,
+      "Standard Kalman": 0.060921548146571955,
+      "Huber Kalman": 0.04928852687360001
+    },
+    "1s": {
+      "Naive iNAV": 0.06170393875048408,
+      "Standard Kalman": 0.06487258853983477,
+      "Huber Kalman": 0.05413346427626889
+    },
+    "5s": {
+      "Naive iNAV": 0.07657925327429208,
+      "Standard Kalman": 0.0791562896678521,
+      "Huber Kalman": 0.07053308279853608
+    },
+    "15s": {
+      "Naive iNAV": 0.10481575668265186,
+      "Standard Kalman": 0.10664349460575871,
+      "Huber Kalman": 0.10055823677385312
+    }
+  },
+  "experiment_2_ablation": [
+    {
+      "variant": "Naive iNAV",
+      "net_pnl": -7203.029107355777,
+      "net_bps": -3131.75178580686,
+      "sharpe": -97.30887849781034,
+      "sortino": -64.39490680333483,
+      "max_drawdown_bps": -3139.403905624101,
+      "turnover": 35108.08576456579,
+      "n_trades": 8726,
+      "win_rate": 0.3363511345404538
+    },
+    {
+      "variant": "Standard Kalman",
+      "net_pnl": -6991.292043457699,
+      "net_bps": -3039.6921928076954,
+      "sharpe": -94.5338058890869,
+      "sortino": -63.02417690728758,
+      "max_drawdown_bps": -3054.967223626849,
+      "turnover": 35368.43083039432,
+      "n_trades": 8791,
+      "win_rate": 0.33704925491980436
+    },
+    {
+      "variant": "Huber Kalman",
+      "net_pnl": -6169.22316648483,
+      "net_bps": -2682.2709419499256,
+      "sharpe": -85.21147987802352,
+      "sortino": -58.92472989402686,
+      "max_drawdown_bps": -2697.545972769079,
+      "turnover": 34713.40166872595,
+      "n_trades": 8628,
+      "win_rate": 0.3464302271673621
+    },
+    {
+      "variant": "Huber + Deadband",
+      "net_pnl": 1937.437555242041,
+      "net_bps": 842.3641544530614,
+      "sharpe": 45.511568304540326,
+      "sortino": 51.46725037700813,
+      "max_drawdown_bps": -82.63842014246724,
+      "turnover": 4923.257686935485,
+      "n_trades": 1222,
+      "win_rate": 0.6145662847790507
+    }
+  ],
+  "experiment_3_latency": [
+    {
+      "latency_ms": 0.0,
+      "variant": "Huber + Deadband",
+      "sharpe": 46.496007599725644,
+      "net_bps": 870.781492086468,
+      "n_trades": 1222
+    },
+    {
+      "latency_ms": 0.0,
+      "variant": "Standard Kalman",
+      "sharpe": -91.95432358198109,
+      "net_bps": -3010.0352375428733,
+      "n_trades": 8791
+    },
+    {
+      "latency_ms": 0.0,
+      "variant": "Naive iNAV",
+      "sharpe": -95.13272876641997,
+      "net_bps": -3108.1138108714695,
+      "n_trades": 8726
+    },
+    {
+      "latency_ms": 10.0,
+      "variant": "Huber + Deadband",
+      "sharpe": 45.511568304540326,
+      "net_bps": 842.3641544530614,
+      "n_trades": 1222
+    },
+    {
+      "latency_ms": 10.0,
+      "variant": "Standard Kalman",
+      "sharpe": -94.5338058890869,
+      "net_bps": -3039.6921928076954,
+      "n_trades": 8791
+    },
+    {
+      "latency_ms": 10.0,
+      "variant": "Naive iNAV",
+      "sharpe": -97.30887849781034,
+      "net_bps": -3131.75178580686,
+      "n_trades": 8726
+    },
+    {
+      "latency_ms": 100.0,
+      "variant": "Huber + Deadband",
+      "sharpe": 37.31076596342739,
+      "net_bps": 649.7515174566882,
+      "n_trades": 1222
+    },
+    {
+      "latency_ms": 100.0,
+      "variant": "Standard Kalman",
+      "sharpe": -109.2070686931881,
+      "net_bps": -3531.613083271118,
+      "n_trades": 8791
+    },
+    {
+      "latency_ms": 100.0,
+      "variant": "Naive iNAV",
+      "sharpe": -112.87275748532535,
+      "net_bps": -3592.579937370865,
+      "n_trades": 8726
+    },
+    {
+      "latency_ms": 1000.0,
+      "variant": "Huber + Deadband",
+      "sharpe": -32.89047848193354,
+      "net_bps": -475.1265817812385,
+      "n_trades": 1222
+    },
+    {
+      "latency_ms": 1000.0,
+      "variant": "Standard Kalman",
+      "sharpe": -163.63443234536834,
+      "net_bps": -6601.134125097045,
+      "n_trades": 8791
+    },
+    {
+      "latency_ms": 1000.0,
+      "variant": "Naive iNAV",
+      "sharpe": -166.9331047202441,
+      "net_bps": -6623.249816748084,
+      "n_trades": 8726
+    },
+    {
+      "latency_ms": 60000.0,
+      "variant": "Huber + Deadband",
+      "sharpe": -100.83216464625043,
+      "net_bps": -2850.1513945611464,
+      "n_trades": 1222
+    },
+    {
+      "latency_ms": 60000.0,
+      "variant": "Standard Kalman",
+      "sharpe": -291.4058601632853,
+      "net_bps": -19441.377937228466,
+      "n_trades": 8791
+    },
+    {
+      "latency_ms": 60000.0,
+      "variant": "Naive iNAV",
+      "sharpe": -289.14149119689466,
+      "net_bps": -19337.71034230441,
+      "n_trades": 8726
+    }
+  ],
+  "experiment_4_regimes": {
+    "Naive iNAV": {
+      "normal": {
+        "net_bps": -1362.4912258524755,
+        "sharpe": -88.53107787156884,
+        "max_dd_bps": -1370.1433456697166,
+        "min_huber_w": 0.007424336441264182
+      },
+      "cpi": {
+        "net_bps": -366.4219849962441,
+        "sharpe": -121.08587392671016,
+        "max_dd_bps": -371.11650128712495,
+        "min_huber_w": 0.018464750324784972
+      },
+      "fomc": {
+        "net_bps": -596.8213562235892,
+        "sharpe": -93.71593349692291,
+        "max_dd_bps": -597.6547037892224,
+        "min_huber_w": 0.013670782333475937
+      },
+      "earnings_gap": {
+        "net_bps": -806.017218734551,
+        "sharpe": -145.19763986857978,
+        "max_dd_bps": -810.8898227089308,
+        "min_huber_w": 0.01031803577107943
+      }
+    },
+    "Standard Kalman": {
+      "normal": {
+        "net_bps": -1272.7563834238606,
+        "sharpe": -84.24998724447696,
+        "max_dd_bps": -1288.031414243014,
+        "min_huber_w": 0.007424336441264182
+      },
+      "cpi": {
+        "net_bps": -361.7453741630614,
+        "sharpe": -106.45479683988268,
+        "max_dd_bps": -363.91245419003036,
+        "min_huber_w": 0.018464750324784972
+      },
+      "fomc": {
+        "net_bps": -629.669878107843,
+        "sharpe": -107.70115742154704,
+        "max_dd_bps": -630.5032256734761,
+        "min_huber_w": 0.013670782333475937
+      },
+      "earnings_gap": {
+        "net_bps": -775.5205571129302,
+        "sharpe": -138.1531768562675,
+        "max_dd_bps": -779.737792786891,
+        "min_huber_w": 0.01031803577107943
+      }
+    },
+    "Huber + Deadband": {
+      "normal": {
+        "net_bps": 792.7043838226683,
+        "sharpe": 83.83898522100418,
+        "max_dd_bps": -8.100245365962328,
+        "min_huber_w": 0.007424336441264182
+      },
+      "cpi": {
+        "net_bps": 56.90554165388576,
+        "sharpe": 42.79217845605608,
+        "max_dd_bps": -11.608975365475091,
+        "min_huber_w": 0.018464750324784972
+      },
+      "fomc": {
+        "net_bps": 85.49740406335687,
+        "sharpe": 28.58223475835091,
+        "max_dd_bps": -17.257655363236765,
+        "min_huber_w": 0.013670782333475937
+      },
+      "earnings_gap": {
+        "net_bps": -92.7431750868494,
+        "sharpe": -29.261617438800716,
+        "max_dd_bps": -127.8277511043957,
+        "min_huber_w": 0.01031803577107943
+      }
+    }
+  }
+}

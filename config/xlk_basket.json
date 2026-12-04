@@ -1,0 +1,26 @@
+{
+  "etf": {
+    "symbol": "XLK",
+    "initial_price": 230.0,
+    "spread_bps": 1.2,
+    "creation_fee_bps": 0.5
+  },
+  "constituents": [
+    {"symbol": "AAPL", "weight": 0.145, "init_price": 228.0, "ann_vol": 0.24, "spread_bps": 1.5, "arrival_hz": 1.20, "beta_mkt": 1.15},
+    {"symbol": "MSFT", "weight": 0.135, "init_price": 425.0, "ann_vol": 0.23, "spread_bps": 1.5, "arrival_hz": 1.15, "beta_mkt": 1.10},
+    {"symbol": "NVDA", "weight": 0.130, "init_price": 138.0, "ann_vol": 0.44, "spread_bps": 2.0, "arrival_hz": 1.60, "beta_mkt": 1.65},
+    {"symbol": "AVGO", "weight": 0.052, "init_price": 175.0, "ann_vol": 0.36, "spread_bps": 2.5, "arrival_hz": 0.65, "beta_mkt": 1.40},
+    {"symbol": "CRM",  "weight": 0.036, "init_price": 325.0, "ann_vol": 0.30, "spread_bps": 3.0, "arrival_hz": 0.35, "beta_mkt": 1.20},
+    {"symbol": "ORCL", "weight": 0.035, "init_price": 182.0, "ann_vol": 0.28, "spread_bps": 2.8, "arrival_hz": 0.40, "beta_mkt": 1.05},
+    {"symbol": "AMD",  "weight": 0.032, "init_price": 142.0, "ann_vol": 0.42, "spread_bps": 2.5, "arrival_hz": 0.85, "beta_mkt": 1.55},
+    {"symbol": "ACN",  "weight": 0.028, "init_price": 355.0, "ann_vol": 0.22, "spread_bps": 3.5, "arrival_hz": 0.12, "beta_mkt": 0.95},
+    {"symbol": "CSCO", "weight": 0.027, "init_price": 58.0,  "ann_vol": 0.21, "spread_bps": 2.2, "arrival_hz": 0.55, "beta_mkt": 0.85},
+    {"symbol": "ADBE", "weight": 0.026, "init_price": 510.0, "ann_vol": 0.31, "spread_bps": 3.8, "arrival_hz": 0.18, "beta_mkt": 1.25},
+    {"symbol": "TXN",  "weight": 0.024, "init_price": 198.0, "ann_vol": 0.25, "spread_bps": 3.2, "arrival_hz": 0.16, "beta_mkt": 1.05},
+    {"symbol": "QCOM", "weight": 0.023, "init_price": 165.0, "ann_vol": 0.33, "spread_bps": 3.0, "arrival_hz": 0.28, "beta_mkt": 1.30},
+    {"symbol": "INTU", "weight": 0.022, "init_price": 640.0, "ann_vol": 0.28, "spread_bps": 4.2, "arrival_hz": 0.08, "beta_mkt": 1.15},
+    {"symbol": "AMAT", "weight": 0.021, "init_price": 180.0, "ann_vol": 0.35, "spread_bps": 3.5, "arrival_hz": 0.15, "beta_mkt": 1.40},
+    {"symbol": "KLAC", "weight": 0.019, "init_price": 680.0, "ann_vol": 0.36, "spread_bps": 4.8, "arrival_hz": 0.05, "beta_mkt": 1.42},
+    {"symbol": "SPY",  "weight": 0.245, "init_price": 595.0, "ann_vol": 0.15, "spread_bps": 0.4, "arrival_hz": 2.50, "beta_mkt": 1.00}
+  ]
+}
